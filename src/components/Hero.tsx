@@ -33,7 +33,7 @@ export const Hero = () => {
                 className="bg-gradient-primary hover:shadow-glow transition-all duration-300"
                 asChild
               >
-                <a href="mailto:junedansari.dev@gmail.com">
+                <a href="mailto:juned060@gmail.com">
                   <Mail className="mr-2 h-5 w-5" />
                   Get In Touch
                 </a>
