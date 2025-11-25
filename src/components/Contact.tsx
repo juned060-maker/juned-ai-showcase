@@ -29,7 +29,7 @@ export const Contact = () => {
 
                   <div className="space-y-4">
                     <a 
-                      href="mailto:junedansari.dev@gmail.com"
+                      href="mailto:juned060@gmail.com"
                       className="flex items-center gap-3 text-foreground hover:text-primary transition-colors group"
                     >
                       <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
@@ -37,7 +37,7 @@ export const Contact = () => {
                       </div>
                       <div>
                         <div className="text-sm text-muted-foreground">Email</div>
-                        <div className="font-medium">junedansari.dev@gmail.com</div>
+                        <div className="font-medium">juned060@gmail.com</div>
                       </div>
                     </a>
 
@@ -98,7 +98,7 @@ export const Contact = () => {
                     className="w-full bg-accent hover:bg-accent/90 text-accent-foreground"
                     asChild
                   >
-                    <a href="mailto:junedansari.dev@gmail.com">
+                    <a href="mailto:juned060@gmail.com">
                       Schedule a Consultation
                     </a>
                   </Button>
