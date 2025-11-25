@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Mail, Linkedin, MapPin } from "lucide-react";
+import { Mail, Linkedin, MapPin, Phone } from "lucide-react";
 
 export const Contact = () => {
   return (
@@ -38,6 +38,19 @@ export const Contact = () => {
                       <div>
                         <div className="text-sm text-muted-foreground">Email</div>
                         <div className="font-medium">juned060@gmail.com</div>
+                      </div>
+                    </a>
+
+                    <a 
+                      href="tel:+919558471858"
+                      className="flex items-center gap-3 text-foreground hover:text-primary transition-colors group"
+                    >
+                      <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+                        <Phone className="h-5 w-5 text-primary" />
+                      </div>
+                      <div>
+                        <div className="text-sm text-muted-foreground">Phone</div>
+                        <div className="font-medium">+91 95584 71858</div>
                       </div>
                     </a>
 
