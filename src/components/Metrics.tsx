@@ -19,11 +19,11 @@ const metricsData = [
   },
   {
     title: "Google Analytics",
-    screenshots: [metrics1, metrics3, metrics4, metrics6, metrics7],
+    screenshots: [metrics3, metrics6, metrics9, metrics10],
   },
   {
     title: "Revenue Data",
-    screenshots: [metrics9, metrics10],
+    screenshots: [],
   },
 ];
 
