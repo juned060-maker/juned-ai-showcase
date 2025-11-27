@@ -111,7 +111,7 @@ export const Contact = () => {
                     className="w-full bg-accent hover:bg-accent/90 text-accent-foreground"
                     asChild
                   >
-                    <a href="mailto:juned060@gmail.com">
+                    <a href="https://calendly.com/juned060" target="_blank" rel="noopener noreferrer">
                       Schedule a Consultation
                     </a>
                   </Button>
