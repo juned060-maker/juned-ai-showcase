@@ -23,7 +23,7 @@ const metricsData = [
   },
   {
     title: "Revenue Data",
-    screenshots: [],
+    screenshots: [metrics1, metrics4, metrics7],
   },
 ];
 
