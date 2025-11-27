@@ -15,11 +15,11 @@ import metrics10 from "@/assets/metrics-screenshot-10.png";
 const metricsData = [
   {
     title: "Google Search Console",
-    screenshots: [metrics1, metrics2, metrics3, metrics4],
+    screenshots: [metrics2, metrics5, metrics8],
   },
   {
     title: "Google Analytics",
-    screenshots: [metrics5, metrics6, metrics7, metrics8],
+    screenshots: [metrics1, metrics3, metrics4, metrics6, metrics7],
   },
   {
     title: "Revenue Data",
