@@ -7,25 +7,25 @@ const industries = [
     icon: Heart,
     title: "Healthcare",
     description: "Medical practices, telehealth, and healthcare technology companies",
-    projects: "15+ Projects",
+    projects: "0 Projects",
   },
   {
     icon: GraduationCap,
     title: "Education",
     description: "Online courses, educational platforms, and academic institutions",
-    projects: "12+ Projects",
+    projects: "3+ Projects",
   },
   {
     icon: Building2,
     title: "B2B Services",
     description: "Consulting, SaaS platforms, and professional services",
-    projects: "20+ Projects",
+    projects: "3+ Projects",
   },
   {
     icon: ShoppingBag,
     title: "E-commerce",
     description: "Online retailers, marketplaces, and product-based businesses",
-    projects: "18+ Projects",
+    projects: "1+ Projects",
   },
 ];
 
