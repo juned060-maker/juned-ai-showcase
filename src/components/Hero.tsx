@@ -23,7 +23,7 @@ export const Hero = () => {
                 </span>
               </h1>
               <p className="text-xl text-muted-foreground max-w-2xl">
-                Proven SEO specialist delivering measurable results with <span className="text-accent font-semibold">8.5M+ impressions</span> and <span className="text-primary font-semibold">$140K+ revenue</span> generated across multiple successful AI-powered platforms.
+                Proven SEO specialist delivering measurable results with <span className="text-accent font-semibold">30M+ impressions</span> and <span className="text-primary font-semibold">$120K+ revenue</span> generated across multiple successful AI-powered platforms.
               </p>
             </div>
 
