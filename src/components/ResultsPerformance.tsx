@@ -5,15 +5,15 @@ import { Badge } from "@/components/ui/badge";
 const metrics = [
   {
     icon: MousePointerClick,
-    value: "130K+",
+    value: "1.5M+",
     title: "Total Clicks",
-    description: "Organic clicks generated across all client projects",
+    description: "Organic clicks generated across all projects",
     color: "text-primary",
     bgColor: "bg-primary/10",
   },
   {
     icon: Eye,
-    value: "524K+",
+    value: "30M+",
     title: "Total Impressions",
     description: "Search impressions driving brand visibility",
     color: "text-accent",
@@ -21,7 +21,7 @@ const metrics = [
   },
   {
     icon: TrendingUp,
-    value: "24.8%",
+    value: "5.3%",
     title: "Average CTR",
     description: "Click-through rate across optimized pages",
     color: "text-green-500",
@@ -29,7 +29,7 @@ const metrics = [
   },
   {
     icon: Target,
-    value: "4.6",
+    value: "20.9",
     title: "Average Position",
     description: "Mean ranking position for target keywords",
     color: "text-primary",
