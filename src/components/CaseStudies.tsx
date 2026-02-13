@@ -13,7 +13,7 @@ const caseStudies = [
       { label: "Impressions", value: "11.2M", growth: "+450%" },
       { label: "Revenue Generated", value: "$71K+", growth: "+280%" },
     ],
-    timeline: "12 months",
+    timeline: "2 years",
     keyTactics: ["Technical SEO audit & fixes", "Content cluster strategy", "Link building campaign", "Conversion rate optimization"],
   },
   {
@@ -26,7 +26,7 @@ const caseStudies = [
       { label: "Impressions", value: "10.8M", growth: "+520%" },
       { label: "Revenue Generated", value: "$40K+", growth: "+350%" },
     ],
-    timeline: "10 months",
+    timeline: "1.6 years",
     keyTactics: ["Competitor analysis & gap targeting", "Programmatic SEO pages", "Schema markup implementation", "Page speed optimization"],
   },
   {
@@ -39,7 +39,7 @@ const caseStudies = [
       { label: "Impressions", value: "8.39M", growth: "+410%" },
       { label: "Revenue Generated", value: "$6.3K+", growth: "+200%" },
     ],
-    timeline: "8 months",
+    timeline: "12 months",
     keyTactics: ["Scalable directory SEO", "Dynamic meta optimization", "Category page targeting", "Internal linking structure"],
   },
 ];
