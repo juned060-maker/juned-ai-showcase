@@ -1,5 +1,6 @@
 import { Hero } from "@/components/Hero";
 import { Projects } from "@/components/Projects";
+import { CaseStudies } from "@/components/CaseStudies";
 import { Metrics } from "@/components/Metrics";
 import { IndustryExpertise } from "@/components/IndustryExpertise";
 import { ResultsPerformance } from "@/components/ResultsPerformance";
@@ -11,6 +12,7 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       <Hero />
       <Projects />
+      <CaseStudies />
       <Metrics />
       <IndustryExpertise />
       <ResultsPerformance />
