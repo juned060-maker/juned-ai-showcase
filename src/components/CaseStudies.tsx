@@ -42,6 +42,71 @@ const caseStudies = [
     timeline: "12 months",
     keyTactics: ["Scalable directory SEO", "Dynamic meta optimization", "Category page targeting", "Internal linking structure"],
   },
+  {
+    title: "StartMyBusiness.com",
+    subtitle: "Startup Resources & Business Planning",
+    challenge: "Improving organic discovery for startup founders looking for pitch deck, business plan, registration, and company launch resources.",
+    strategy: "Built topic-aligned landing and resource content around practical startup formation queries, supported by internal linking between tools, services, and educational pages.",
+    results: [
+      { label: "Organic Clicks", value: "1.9K", growth: "Search Console" },
+      { label: "Impressions", value: "913K", growth: "Search Console" },
+      { label: "Average CTR", value: "0.2%", growth: "Search Console" },
+    ],
+    timeline: "Mar 1–Dec 19, 2026",
+    keyTactics: ["Startup keyword targeting", "Resource content optimization", "Internal linking", "Search performance analysis"],
+  },
+  {
+    title: "Open a European Company",
+    subtitle: "European Company Formation",
+    challenge: "Increasing visibility across a broad range of country-specific and cross-border company formation services.",
+    strategy: "Mapped high-intent European incorporation queries to service and jurisdiction pages, strengthened internal linking, and aligned content with formation, tax, and compliance topics.",
+    results: [
+      { label: "Organic Clicks", value: "4.42K", growth: "Search Console" },
+      { label: "Impressions", value: "2.62M", growth: "Search Console" },
+      { label: "Average CTR", value: "0.2%", growth: "Search Console" },
+    ],
+    timeline: "Mar 1–Dec 19, 2026",
+    keyTactics: ["Jurisdictional landing pages", "Commercial keyword targeting", "Technical SEO", "Topical internal linking"],
+  },
+  {
+    title: "UCI Ltd.",
+    subtitle: "International Company Formation",
+    challenge: "Helping a global company formation brand attract qualified organic traffic across international incorporation and compliance searches.",
+    strategy: "Optimized country and service content around company formation intent, improved page relevance, and connected supporting guides to commercial service pages.",
+    results: [
+      { label: "Organic Clicks", value: "1.23K", growth: "Search Console" },
+      { label: "Impressions", value: "548K", growth: "Search Console" },
+      { label: "Average CTR", value: "0.2%", growth: "Search Console" },
+    ],
+    timeline: "Mar 1–Dec 19, 2026",
+    keyTactics: ["International SEO", "Country page optimization", "Compliance content", "Commercial page structure"],
+  },
+  {
+    title: "Readymade Companies Worldwide",
+    subtitle: "Ready-Made Company Marketplace",
+    challenge: "Generating qualified demand for shelf companies and ready-made business acquisitions across a highly commercial search landscape.",
+    strategy: "Targeted ready-made company and buyer intent queries with focused marketplace pages, structured category coverage, and useful acquisition guidance.",
+    results: [
+      { label: "Organic Clicks", value: "3.72K", growth: "Search Console" },
+      { label: "Impressions", value: "365K", growth: "Search Console" },
+      { label: "Average CTR", value: "1%", growth: "Search Console" },
+    ],
+    timeline: "Mar 1–Dec 19, 2026",
+    keyTactics: ["Commercial intent targeting", "Marketplace page SEO", "Buyer guidance content", "Conversion-focused structure"],
+  },
+  {
+    title: "Pearl Accountants",
+    subtitle: "Accounting, Tax & Business Advisory",
+    challenge: "Strengthening organic visibility for accounting, tax planning, bookkeeping, payroll, and business compliance services in a competitive local market.",
+    strategy: "Organized service-led content around core accounting and tax needs, improved location relevance, and supported service pages with practical expert guidance.",
+    results: [
+      { label: "Organic Clicks", value: "3.31K", growth: "Search Console" },
+      { label: "Impressions", value: "1.18M", growth: "Search Console" },
+      { label: "Average CTR", value: "0.3%", growth: "Search Console" },
+    ],
+    timeline: "Mar 1–Dec 19, 2026",
+    keyTactics: ["Local SEO", "Accounting service optimization", "Tax and compliance content", "Trust-focused page structure"],
+  },
 ];
 
 export const CaseStudies = () => {
@@ -123,7 +188,7 @@ export const CaseStudies = () => {
                           </div>
                           <div className="text-sm text-muted-foreground mb-2">{result.label}</div>
                           <div className="inline-flex items-center gap-1 text-xs font-semibold text-accent">
-                            <ArrowUpRight className="w-3 h-3" />
+                            {result.growth !== "Search Console" && <ArrowUpRight className="w-3 h-3" />}
                             {result.growth}
                           </div>
                         </div>
