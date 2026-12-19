@@ -11,16 +11,16 @@ import metrics7 from "@/assets/metrics-screenshot-7.png";
 import metrics8 from "@/assets/metrics-screenshot-8.png";
 import metrics9 from "@/assets/metrics-screenshot-9.png";
 import metrics10 from "@/assets/metrics-screenshot-10.png";
-import startBusinessSearchConsole from "@/assets/metrics-startmybusiness-search-console.png.asset.json";
-import startBusinessAnalytics from "@/assets/metrics-startmybusiness-analytics.png.asset.json";
-import europeanCompanySearchConsole from "@/assets/metrics-openaeuropean-search-console.png.asset.json";
-import europeanCompanyAnalytics from "@/assets/metrics-openaeuropean-analytics.png.asset.json";
-import readymadeCompaniesSearchConsole from "@/assets/metrics-readymadecompanies-search-console.png.asset.json";
-import readymadeCompaniesAnalytics from "@/assets/metrics-readymadecompanies-analytics.png.asset.json";
-import uciSearchConsole from "@/assets/metrics-uci-search-console.png.asset.json";
-import uciAnalytics from "@/assets/metrics-uci-analytics.png.asset.json";
-import dubaiCompanySearchConsole from "@/assets/metrics-openadubai-search-console.png.asset.json";
-import dubaiCompanyAnalytics from "@/assets/metrics-openadubai-analytics.png.asset.json";
+import startBusinessSearchConsole from "@/assets/metrics-startmybusiness-search-console.png";
+import startBusinessAnalytics from "@/assets/metrics-startmybusiness-analytics.png";
+import europeanCompanySearchConsole from "@/assets/metrics-openaeuropean-search-console.png";
+import europeanCompanyAnalytics from "@/assets/metrics-openaeuropean-analytics.png";
+import readymadeCompaniesSearchConsole from "@/assets/metrics-readymadecompanies-search-console.png";
+import readymadeCompaniesAnalytics from "@/assets/metrics-readymadecompanies-analytics.png";
+import uciSearchConsole from "@/assets/metrics-uci-search-console.png";
+import uciAnalytics from "@/assets/metrics-uci-analytics.png";
+import dubaiCompanySearchConsole from "@/assets/metrics-openadubai-search-console.png";
+import dubaiCompanyAnalytics from "@/assets/metrics-openadubai-analytics.png";
 
 const metricsData = [
   {
@@ -29,11 +29,11 @@ const metricsData = [
       { src: metrics2, alt: "Google Search Console report 1", label: "Google Search Console report" },
       { src: metrics5, alt: "Google Search Console report 2", label: "Google Search Console report" },
       { src: metrics8, alt: "Google Search Console report 3", label: "Google Search Console report" },
-      { src: startBusinessSearchConsole.url, alt: "Start My Business Google Search Console report", label: "startmybusiness.com" },
-      { src: europeanCompanySearchConsole.url, alt: "Open a European Company Google Search Console report", label: "openaeuropeancompany.com" },
-      { src: readymadeCompaniesSearchConsole.url, alt: "Readymade Companies Worldwide Google Search Console report", label: "readymadecompaniesworldwide.com" },
-      { src: uciSearchConsole.url, alt: "UCI Ltd. Google Search Console report", label: "uci-ltd.com" },
-      { src: dubaiCompanySearchConsole.url, alt: "Open a Dubai Company Google Search Console report", label: "openadubaicompany.com" },
+      { src: startBusinessSearchConsole, alt: "Start My Business Google Search Console report", label: "startmybusiness.com" },
+      { src: europeanCompanySearchConsole, alt: "Open a European Company Google Search Console report", label: "openaeuropeancompany.com" },
+      { src: readymadeCompaniesSearchConsole, alt: "Readymade Companies Worldwide Google Search Console report", label: "readymadecompaniesworldwide.com" },
+      { src: uciSearchConsole, alt: "UCI Ltd. Google Search Console report", label: "uci-ltd.com" },
+      { src: dubaiCompanySearchConsole, alt: "Open a Dubai Company Google Search Console report", label: "openadubaicompany.com" },
     ],
   },
   {
@@ -43,11 +43,11 @@ const metricsData = [
       { src: metrics6, alt: "Google Analytics report 2", label: "Google Analytics report" },
       { src: metrics9, alt: "Google Analytics report 3", label: "Google Analytics report" },
       { src: metrics10, alt: "Google Analytics report 4", label: "Google Analytics report" },
-      { src: startBusinessAnalytics.url, alt: "Start My Business Google Analytics report", label: "Start My Business" },
-      { src: europeanCompanyAnalytics.url, alt: "Open a European Company Google Analytics report", label: "Open a European Company" },
-      { src: readymadeCompaniesAnalytics.url, alt: "Readymade Companies Worldwide Google Analytics report", label: "Readymade Companies Worldwide" },
-      { src: uciAnalytics.url, alt: "UCI Ltd. Google Analytics report", label: "UCI Ltd." },
-      { src: dubaiCompanyAnalytics.url, alt: "Open a Dubai Company Google Analytics report", label: "Open a Dubai Company" },
+      { src: startBusinessAnalytics, alt: "Start My Business Google Analytics report", label: "Start My Business" },
+      { src: europeanCompanyAnalytics, alt: "Open a European Company Google Analytics report", label: "Open a European Company" },
+      { src: readymadeCompaniesAnalytics, alt: "Readymade Companies Worldwide Google Analytics report", label: "Readymade Companies Worldwide" },
+      { src: uciAnalytics, alt: "UCI Ltd. Google Analytics report", label: "UCI Ltd." },
+      { src: dubaiCompanyAnalytics, alt: "Open a Dubai Company Google Analytics report", label: "Open a Dubai Company" },
     ],
   },
   {
