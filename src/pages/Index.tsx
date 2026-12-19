@@ -21,7 +21,7 @@ const Index = () => {
       
       <footer className="py-8 px-4 border-t border-border/50">
         <div className="container text-center text-sm text-muted-foreground">
-          <p>© 2025 Juned Ansari. SEO Specialist delivering measurable organic growth.</p>
+          <p>© 2025 Juned Ansari. Digital Marketing Manager delivering measurable growth.</p>
         </div>
       </footer>
     </div>

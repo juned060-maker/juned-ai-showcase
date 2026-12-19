@@ -1,37 +1,37 @@
-import { MousePointerClick, Eye, TrendingUp, Target } from "lucide-react";
+import { MousePointerClick, Eye, Target, ShoppingBag } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 
 const metrics = [
   {
     icon: MousePointerClick,
-    value: "1.5M+",
-    title: "Total Clicks",
-    description: "Organic clicks generated across all projects",
+    value: "≈1.61M",
+    title: "Reported Organic Clicks",
+    description: "Approximate combined Google Search Console clicks across portfolio properties",
     color: "text-primary",
     bgColor: "bg-primary/10",
   },
   {
     icon: Eye,
-    value: "30M+",
-    title: "Total Impressions",
-    description: "Search impressions driving brand visibility",
+    value: "≈36.2M",
+    title: "Reported Search Impressions",
+    description: "Approximate combined Google Search Console impressions across portfolio properties",
     color: "text-accent",
     bgColor: "bg-accent/10",
   },
   {
-    icon: TrendingUp,
-    value: "5.3%",
-    title: "Average CTR",
-    description: "Click-through rate across optimized pages",
+    icon: Target,
+    value: "324",
+    title: "Google Ads Conversions",
+    description: "Conversions shown across the three supplied Ads reports",
     color: "text-green-500",
     bgColor: "bg-green-500/10",
   },
   {
-    icon: Target,
-    value: "20.9",
-    title: "Average Position",
-    description: "Mean ranking position for target keywords",
+    icon: ShoppingBag,
+    value: "18",
+    title: "Amazon Products Managed",
+    description: "Products managed through Amazon Seller Central",
     color: "text-primary",
     bgColor: "bg-primary/10",
   },
@@ -49,7 +49,7 @@ export const ResultsPerformance = () => {
             Selected Results & Performance
           </h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            Data-driven outcomes from 3.5+ years of strategic SEO implementations
+            Approximate organic totals combine reported Search Console results across sites. Generative AI visibility is excluded to avoid double-counting; Google Ads and Amazon results are shown separately.
           </p>
         </div>
 

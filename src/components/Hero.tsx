@@ -12,18 +12,18 @@ export const Hero = () => {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8 animate-slide-up">
             <Badge variant="outline" className="border-primary text-primary w-fit">
-              SEO SPECIALIST
+              DIGITAL MARKETING MANAGER
             </Badge>
             
             <div>
               <h1 className="text-5xl md:text-7xl font-bold mb-4">
                 Juned Ansari —{" "}
                 <span className="bg-gradient-primary bg-clip-text text-transparent">
-                  SEO Growth Expert
+                  Digital Marketing Manager
                 </span>
               </h1>
               <p className="text-xl text-muted-foreground max-w-2xl">
-                Proven SEO specialist delivering measurable results with <span className="text-accent font-semibold">30M+ impressions</span> and <span className="text-primary font-semibold">$120K+ revenue</span> generated across multiple successful AI-powered platforms.
+                Digital marketing leader with an SEO executive background, delivering measurable growth across organic search, Google Ads, analytics, generative AI visibility, and Amazon. Reported portfolio results include approximately <span className="text-accent font-semibold">36.2M search impressions</span> and <span className="text-primary font-semibold">$120K+ revenue</span>, alongside recent paid media and marketplace results.
               </p>
             </div>
 
@@ -51,26 +51,33 @@ export const Hero = () => {
               </Button>
             </div>
 
-            <div className="grid grid-cols-3 gap-6 pt-8">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-8">
               <div className="space-y-1">
                 <div className="text-3xl font-bold bg-gradient-primary bg-clip-text text-transparent">
-                  1.59M+
+                  ≈1.61M
                 </div>
-                <div className="text-sm text-muted-foreground">Total Clicks</div>
+                <div className="text-sm text-muted-foreground">Reported Organic Clicks</div>
               </div>
               <div className="space-y-1">
                 <div className="text-3xl font-bold bg-gradient-primary bg-clip-text text-transparent">
-                  30M+
+                  ≈36.2M
                 </div>
-                <div className="text-sm text-muted-foreground">Impressions</div>
+                <div className="text-sm text-muted-foreground">Reported Search Impressions</div>
               </div>
               <div className="space-y-1">
                 <div className="text-3xl font-bold bg-gradient-primary bg-clip-text text-transparent">
-                  3+
+                  324
                 </div>
-                <div className="text-sm text-muted-foreground">Major Projects</div>
+                <div className="text-sm text-muted-foreground">Google Ads Conversions*</div>
+              </div>
+              <div className="space-y-1">
+                <div className="text-3xl font-bold bg-gradient-primary bg-clip-text text-transparent">
+                  18
+                </div>
+                <div className="text-sm text-muted-foreground">Amazon Products Managed</div>
               </div>
             </div>
+            <p className="text-xs text-muted-foreground">Organic totals combine reported Search Console data across portfolio sites; Google Ads conversions and Amazon products are separate metrics. *Conversions total the three supplied Google Ads reports.</p>
           </div>
 
           <div className="relative">
