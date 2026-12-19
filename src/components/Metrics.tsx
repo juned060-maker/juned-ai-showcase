@@ -35,6 +35,8 @@ import uciGenerativeAI from "@/assets/metrics-generative-ai-uci.png";
 import startBusinessGoogleAds from "@/assets/metrics-google-ads-startmybusiness.png";
 import sellPracticeGoogleAds from "@/assets/metrics-google-ads-sellpractice.png";
 import googleAdsOverview from "@/assets/metrics-google-ads-overview.png";
+import amazonProductListings from "@/assets/metrics-amazon-product-listings.png";
+import amazonOrders from "@/assets/metrics-amazon-orders.png";
 
 const metricsData = [
   {
@@ -89,6 +91,13 @@ const metricsData = [
     ],
   },
   {
+    title: "Amazon",
+    screenshots: [
+      { src: amazonProductListings, alt: "Amazon Seller Central product listings", label: "Amazon Seller Central · Manage products" },
+      { src: amazonOrders, alt: "Amazon Seller Central customer orders", label: "Amazon Seller Central · Orders" },
+    ],
+  },
+  {
     title: "Revenue Data",
     screenshots: [metrics1, metrics4, metrics7].map((src, index) => ({
       src,
@@ -115,11 +124,12 @@ export const Metrics = () => {
         </div>
 
         <Tabs defaultValue="search-console" className="w-full">
-          <TabsList className="grid w-full max-w-3xl mx-auto grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 mb-8">
+          <TabsList className="grid w-full max-w-4xl mx-auto grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 mb-8">
             <TabsTrigger value="search-console">Search Console</TabsTrigger>
             <TabsTrigger value="analytics">Analytics</TabsTrigger>
             <TabsTrigger value="generative-ai">Generative AI</TabsTrigger>
             <TabsTrigger value="google-ads">Google Ads</TabsTrigger>
+            <TabsTrigger value="amazon">Amazon</TabsTrigger>
             <TabsTrigger value="revenue">Revenue</TabsTrigger>
           </TabsList>
 
@@ -191,9 +201,26 @@ export const Metrics = () => {
             </div>
           </TabsContent>
 
-          <TabsContent value="revenue" className="space-y-6">
+          <TabsContent value="amazon" className="space-y-6">
             <div className="grid md:grid-cols-2 gap-6">
               {metricsData[4].screenshots.map((screenshot, index) => (
+                <Card key={index} className="overflow-hidden border-border/50 bg-card/50 backdrop-blur-sm">
+                  <CardContent className="p-0">
+                    <img 
+                      src={screenshot.src} 
+                      alt={screenshot.alt}
+                      className="w-full h-auto object-contain"
+                    />
+                    <p className="border-t border-border/50 px-4 py-3 text-sm text-muted-foreground">{screenshot.label}</p>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </TabsContent>
+
+          <TabsContent value="revenue" className="space-y-6">
+            <div className="grid md:grid-cols-2 gap-6">
+              {metricsData[5].screenshots.map((screenshot, index) => (
                 <Card key={index} className="overflow-hidden border-border/50 bg-card/50 backdrop-blur-sm">
                   <CardContent className="p-0">
                     <img 
