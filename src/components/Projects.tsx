@@ -11,8 +11,8 @@ import openEuropeanCompanyImg from "@/assets/project-openaeuropeancompany.png";
 import readymadeCompaniesImg from "@/assets/project-readymadecompanies.png";
 import uciLtdImg from "@/assets/project-uci-ltd.png";
 import openDubaiCompanyImg from "@/assets/project-openadubaicompany.png";
-import sellPracticeImg from "@/assets/metrics-sellpractice-search-console.png";
-import pearlAccountantsImg from "@/assets/metrics-pearlaccountants-search-console.png";
+import sellPracticeImg from "@/assets/project-sellpractice.png";
+import pearlAccountantsImg from "@/assets/project-pearlaccountants.png";
 
 type Project = {
   title: string;
