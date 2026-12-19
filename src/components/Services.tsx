@@ -1,52 +1,50 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { 
-  Search, 
-  TrendingUp, 
-  FileText, 
-  Link2, 
-  BarChart, 
+import {
+  Search,
+  FileText,
+  BarChart,
   Target,
-  Code,
-  Zap
+  ShoppingBag,
+  Zap,
 } from "lucide-react";
 
 const services = [
   {
     icon: Search,
-    title: "Technical SEO",
-    description: "Core web vitals optimization, site architecture, crawlability improvements, and structured data implementation.",
-    tags: ["Site Speed", "Schema Markup", "XML Sitemaps"],
+    title: "SEO & Organic Growth",
+    description: "Technical and on-page SEO that improves discoverability, strengthens topical authority, and attracts qualified organic traffic.",
+    tags: ["Technical SEO", "Search Console", "Organic Visibility"],
   },
   {
     icon: Target,
-    title: "Keyword Strategy",
-    description: "Data-driven keyword research, competitive analysis, search intent mapping, and topical authority development.",
-    tags: ["Intent Analysis", "Topic Clusters", "ROI Tracking"],
+    title: "Paid Media & Google Ads",
+    description: "Search campaign planning and optimization focused on reaching high-intent audiences and measuring conversion outcomes.",
+    tags: ["Campaign Strategy", "Audience Intent", "Conversions"],
   },
   {
     icon: FileText,
-    title: "Content Optimization",
-    description: "SEO-optimized content creation, on-page optimization, entity-driven content strategy, and content gap analysis.",
-    tags: ["Content Strategy", "Internal Linking", "E-E-A-T"],
+    title: "Content & AI Search Visibility",
+    description: "Search-led content strategy that builds topical relevance and helps brands surface across traditional and generative search experiences.",
+    tags: ["Content Strategy", "Topic Clusters", "AI Visibility"],
   },
   {
-    icon: Link2,
-    title: "Link Building",
-    description: "White-hat link acquisition strategies, digital PR campaigns, and strategic partnership development.",
-    tags: ["Digital PR", "Guest Posting", "Resource Links"],
+    icon: ShoppingBag,
+    title: "E-commerce & Amazon",
+    description: "Marketplace growth support spanning product listing optimization, catalog management, and performance monitoring.",
+    tags: ["Listing Optimization", "Catalog Growth", "Amazon"],
   },
   {
     icon: BarChart,
-    title: "Analytics & Reporting",
-    description: "Comprehensive performance tracking, data visualization, conversion optimization, and actionable insights.",
-    tags: ["GSC", "GA4", "Revenue Tracking"],
+    title: "Analytics & Measurement",
+    description: "Connect channel performance to business outcomes with reliable tracking, key-event analysis, and actionable reporting.",
+    tags: ["GA4", "Key Events", "Performance Reporting"],
   },
   {
     icon: Zap,
-    title: "Growth Strategy",
-    description: "Full-funnel SEO strategies designed to drive measurable revenue growth and sustainable organic traffic.",
-    tags: ["Conversion Rate", "User Intent", "Scalability"],
+    title: "Full-Funnel Growth Strategy",
+    description: "Align organic, paid, content, and marketplace activity around audience needs, conversion goals, and sustainable business growth.",
+    tags: ["Channel Planning", "Conversion Focus", "Scalable Growth"],
   },
 ];
 
@@ -56,13 +54,13 @@ export const Services = () => {
       <div className="container">
         <div className="text-center mb-16 space-y-4">
           <Badge variant="outline" className="border-primary text-primary">
-            SEO SERVICES
+            DIGITAL MARKETING SERVICES
           </Badge>
           <h2 className="text-4xl md:text-5xl font-bold">
-            Comprehensive <span className="bg-gradient-primary bg-clip-text text-transparent">SEO Solutions</span>
+            Comprehensive <span className="bg-gradient-primary bg-clip-text text-transparent">Digital Marketing</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Full-spectrum SEO services designed to maximize organic visibility and drive sustainable business growth
+            Integrated strategies across search, paid media, content, marketplaces, and analytics to drive measurable business growth
           </p>
         </div>
 
