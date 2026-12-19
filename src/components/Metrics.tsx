@@ -224,10 +224,11 @@ export const Metrics = () => {
                 <Card key={index} className="overflow-hidden border-border/50 bg-card/50 backdrop-blur-sm">
                   <CardContent className="p-0">
                     <img 
-                      src={screenshot} 
-                      alt={`Revenue data ${index + 1}`}
+                      src={screenshot.src}
+                      alt={screenshot.alt}
                       className="w-full h-auto object-contain"
                     />
+                    <p className="border-t border-border/50 px-4 py-3 text-sm text-muted-foreground">{screenshot.label}</p>
                   </CardContent>
                 </Card>
               ))}
