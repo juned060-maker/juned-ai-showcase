@@ -75,7 +75,7 @@ const projects: Project[] = [
     title: "StartMyBusiness.com",
     url: "https://startmybusiness.com/",
     image: startMyBusinessImg,
-    description: "SEO project with search performance shown in Google Search Console.",
+    description: "Business launch platform offering pitch decks, business plans, startup tools, and resources for building, launching, and growing a company.",
     evidence: "Google Search Console · Mar 1–Dec 19, 2026",
     metrics: [
       { icon: TrendingUp, label: "Clicks", value: "1.9K" },
@@ -89,7 +89,7 @@ const projects: Project[] = [
     title: "Open a European Company",
     url: "https://www.openaeuropeancompany.com/",
     image: openEuropeanCompanyImg,
-    description: "SEO project with search performance shown in Google Search Console.",
+    description: "European company formation services covering multi-jurisdictional incorporation, group structures, accounting, tax, EU trade, and business compliance.",
     evidence: "Google Search Console · Mar 1–Dec 19, 2026",
     metrics: [
       { icon: TrendingUp, label: "Clicks", value: "4.42K" },
@@ -103,7 +103,7 @@ const projects: Project[] = [
     title: "Readymade Companies Worldwide",
     url: "https://www.readymadecompaniesworldwide.com/",
     image: readymadeCompaniesImg,
-    description: "SEO project with search performance shown in Google Search Console.",
+    description: "Ready-made and shelf company marketplace helping entrepreneurs launch quickly with established company listings and international acquisition support.",
     evidence: "Google Search Console · Mar 1–Dec 19, 2026",
     metrics: [
       { icon: TrendingUp, label: "Clicks", value: "3.72K" },
@@ -117,7 +117,7 @@ const projects: Project[] = [
     title: "UCI Ltd.",
     url: "https://www.uci-ltd.com/",
     image: uciLtdImg,
-    description: "SEO project with search performance shown in Google Search Console.",
+    description: "International company formation services for global businesses, providing expert support across incorporation, compliance, tax, and cross-border expansion.",
     evidence: "Google Search Console · Mar 1–Dec 19, 2026",
     metrics: [
       { icon: TrendingUp, label: "Clicks", value: "1.23K" },
@@ -131,7 +131,7 @@ const projects: Project[] = [
     title: "Open a Dubai Company",
     url: "https://www.openadubaicompany.com/",
     image: openDubaiCompanyImg,
-    description: "SEO project with search performance shown in Google Search Console.",
+    description: "Dubai business setup advisory for mainland and free-zone company formation, guiding startups and international businesses through the full incorporation process.",
     evidence: "Google Search Console · Mar 1–Dec 19, 2026",
     metrics: [
       { icon: TrendingUp, label: "Clicks", value: "211" },
