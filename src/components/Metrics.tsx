@@ -25,6 +25,13 @@ import sellPracticeSearchConsole from "@/assets/metrics-sellpractice-search-cons
 import sellPracticeAnalytics from "@/assets/metrics-sellpractice-analytics.png";
 import pearlAccountantsSearchConsole from "@/assets/metrics-pearlaccountants-search-console.png";
 import pearlAccountantsAnalytics from "@/assets/metrics-pearlaccountants-analytics.png";
+import pearlAccountantsGenerativeAI from "@/assets/metrics-generative-ai-pearlaccountants.png";
+import sellPracticeGenerativeAI from "@/assets/metrics-generative-ai-sellpractice.png";
+import startBusinessGenerativeAI from "@/assets/metrics-generative-ai-startmybusiness.png";
+import dubaiCompanyGenerativeAI from "@/assets/metrics-generative-ai-openadubai.png";
+import europeanCompanyGenerativeAI from "@/assets/metrics-generative-ai-openaeuropean.png";
+import readymadeCompaniesGenerativeAI from "@/assets/metrics-generative-ai-readymadecompanies.png";
+import uciGenerativeAI from "@/assets/metrics-generative-ai-uci.png";
 
 const metricsData = [
   {
@@ -59,6 +66,18 @@ const metricsData = [
     ],
   },
   {
+    title: "Generative AI Results",
+    screenshots: [
+      { src: pearlAccountantsGenerativeAI, alt: "Pearl Accountants Google Search Console Generative AI results", label: "Pearl Accountants" },
+      { src: sellPracticeGenerativeAI, alt: "SellPractice Google Search Console Generative AI results", label: "sellpractice.co.uk" },
+      { src: startBusinessGenerativeAI, alt: "Start My Business Google Search Console Generative AI results", label: "Start My Business" },
+      { src: dubaiCompanyGenerativeAI, alt: "Open a Dubai Company Google Search Console Generative AI results", label: "Open a Dubai Company" },
+      { src: europeanCompanyGenerativeAI, alt: "Open a European Company Google Search Console Generative AI results", label: "Open a European Company" },
+      { src: readymadeCompaniesGenerativeAI, alt: "Readymade Companies Worldwide Google Search Console Generative AI results", label: "Readymade Companies Worldwide" },
+      { src: uciGenerativeAI, alt: "UCI Ltd. Google Search Console Generative AI results", label: "UCI Ltd." },
+    ],
+  },
+  {
     title: "Revenue Data",
     screenshots: [metrics1, metrics4, metrics7].map((src, index) => ({
       src,
@@ -85,9 +104,10 @@ export const Metrics = () => {
         </div>
 
         <Tabs defaultValue="search-console" className="w-full">
-          <TabsList className="grid w-full max-w-md mx-auto grid-cols-3 mb-8">
+          <TabsList className="grid w-full max-w-md mx-auto grid-cols-4 mb-8">
             <TabsTrigger value="search-console">Search Console</TabsTrigger>
             <TabsTrigger value="analytics">Analytics</TabsTrigger>
+            <TabsTrigger value="generative-ai">Generative AI</TabsTrigger>
             <TabsTrigger value="revenue">Revenue</TabsTrigger>
           </TabsList>
 
@@ -125,9 +145,26 @@ export const Metrics = () => {
             </div>
           </TabsContent>
 
-          <TabsContent value="revenue" className="space-y-6">
+          <TabsContent value="generative-ai" className="space-y-6">
             <div className="grid md:grid-cols-2 gap-6">
               {metricsData[2].screenshots.map((screenshot, index) => (
+                <Card key={index} className="overflow-hidden border-border/50 bg-card/50 backdrop-blur-sm">
+                  <CardContent className="p-0">
+                    <img 
+                      src={screenshot.src} 
+                      alt={screenshot.alt}
+                      className="w-full h-auto object-contain"
+                    />
+                    <p className="border-t border-border/50 px-4 py-3 text-sm text-muted-foreground">{screenshot.label}</p>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </TabsContent>
+
+          <TabsContent value="revenue" className="space-y-6">
+            <div className="grid md:grid-cols-2 gap-6">
+              {metricsData[3].screenshots.map((screenshot, index) => (
                 <Card key={index} className="overflow-hidden border-border/50 bg-card/50 backdrop-blur-sm">
                   <CardContent className="p-0">
                     <img 
