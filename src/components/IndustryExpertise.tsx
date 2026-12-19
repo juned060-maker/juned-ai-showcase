@@ -1,31 +1,31 @@
-import { Heart, GraduationCap, Building2, ShoppingBag } from "lucide-react";
+import { GraduationCap, Building2, BriefcaseBusiness, ShoppingBag } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 
 const industries = [
   {
-    icon: Heart,
-    title: "Healthcare",
-    description: "Medical practices, telehealth, and healthcare technology companies",
-    projects: "0 Projects",
-  },
-  {
     icon: GraduationCap,
-    title: "Education",
-    description: "Online courses, educational platforms, and academic institutions",
-    projects: "3+ Projects",
+    title: "AI & Education",
+    description: "AI homework, content tools, AI directories, and education-focused platforms",
+    projects: "3 Projects",
   },
   {
     icon: Building2,
-    title: "B2B Services",
-    description: "Consulting, SaaS platforms, and professional services",
-    projects: "3+ Projects",
+    title: "Company Formation",
+    description: "International, European, Dubai, and ready-made company formation services",
+    projects: "5 Projects",
+  },
+  {
+    icon: BriefcaseBusiness,
+    title: "Accounting & B2B",
+    description: "Accounting, tax advisory, practice sales, consulting, and professional services",
+    projects: "2 Projects",
   },
   {
     icon: ShoppingBag,
-    title: "E-commerce",
-    description: "Online retailers, marketplaces, and product-based businesses",
-    projects: "1+ Projects",
+    title: "E-commerce & Amazon",
+    description: "AI marketplaces, online retail, product listings, and Amazon Seller Central",
+    projects: "18+ Products",
   },
 ];
 
