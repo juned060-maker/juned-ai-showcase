@@ -6,6 +6,11 @@ import type { LucideIcon } from "lucide-react";
 import assignmentGptImg from "@/assets/project-assignmentgpt.png";
 import bypassAiImg from "@/assets/project-bypassai.png";
 import findMyAiToolImg from "@/assets/project-findmyaitool.png";
+import startMyBusinessImg from "@/assets/project-startmybusiness.png";
+import openEuropeanCompanyImg from "@/assets/project-openaeuropeancompany.png";
+import readymadeCompaniesImg from "@/assets/project-readymadecompanies.png";
+import uciLtdImg from "@/assets/project-uci-ltd.png";
+import openDubaiCompanyImg from "@/assets/project-openadubaicompany.png";
 
 type Project = {
   title: string;
@@ -69,6 +74,7 @@ const projects: Project[] = [
   {
     title: "StartMyBusiness.com",
     url: "https://startmybusiness.com/",
+    image: startMyBusinessImg,
     description: "SEO project with search performance shown in Google Search Console.",
     evidence: "Google Search Console · Mar 1–Dec 19, 2026",
     metrics: [
@@ -82,6 +88,7 @@ const projects: Project[] = [
   {
     title: "Open a European Company",
     url: "https://www.openaeuropeancompany.com/",
+    image: openEuropeanCompanyImg,
     description: "SEO project with search performance shown in Google Search Console.",
     evidence: "Google Search Console · Mar 1–Dec 19, 2026",
     metrics: [
@@ -95,6 +102,7 @@ const projects: Project[] = [
   {
     title: "Readymade Companies Worldwide",
     url: "https://www.readymadecompaniesworldwide.com/",
+    image: readymadeCompaniesImg,
     description: "SEO project with search performance shown in Google Search Console.",
     evidence: "Google Search Console · Mar 1–Dec 19, 2026",
     metrics: [
@@ -108,6 +116,7 @@ const projects: Project[] = [
   {
     title: "UCI Ltd.",
     url: "https://www.uci-ltd.com/",
+    image: uciLtdImg,
     description: "SEO project with search performance shown in Google Search Console.",
     evidence: "Google Search Console · Mar 1–Dec 19, 2026",
     metrics: [
@@ -121,6 +130,7 @@ const projects: Project[] = [
   {
     title: "Open a Dubai Company",
     url: "https://www.openadubaicompany.com/",
+    image: openDubaiCompanyImg,
     description: "SEO project with search performance shown in Google Search Console.",
     evidence: "Google Search Console · Mar 1–Dec 19, 2026",
     metrics: [
