@@ -1,12 +1,23 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { ExternalLink, TrendingUp, Users, DollarSign } from "lucide-react";
+import { ExternalLink, TrendingUp, Users, DollarSign, Target, BarChart3, Building2 } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import assignmentGptImg from "@/assets/project-assignmentgpt.png";
 import bypassAiImg from "@/assets/project-bypassai.png";
 import findMyAiToolImg from "@/assets/project-findmyaitool.png";
 
-const projects = [
+type Project = {
+  title: string;
+  url: string;
+  description: string;
+  image?: string;
+  evidence?: string;
+  metrics: { icon: LucideIcon; label: string; value: string }[];
+  highlights: string[];
+};
+
+const projects: Project[] = [
   {
     title: "AssignmentGPT.AI",
     url: "http://assignmentgpt.ai/",
@@ -55,6 +66,71 @@ const projects = [
       "22.5 average position",
     ],
   },
+  {
+    title: "StartMyBusiness.com",
+    url: "https://startmybusiness.com/",
+    description: "SEO project with search performance shown in Google Search Console.",
+    evidence: "Google Search Console · Mar 1–Dec 19, 2026",
+    metrics: [
+      { icon: TrendingUp, label: "Clicks", value: "1.9K" },
+      { icon: Users, label: "Impressions", value: "913K" },
+      { icon: Target, label: "Avg. CTR", value: "0.2%" },
+      { icon: BarChart3, label: "Avg. Position", value: "23.8" },
+    ],
+    highlights: [],
+  },
+  {
+    title: "Open a European Company",
+    url: "https://www.openaeuropeancompany.com/",
+    description: "SEO project with search performance shown in Google Search Console.",
+    evidence: "Google Search Console · Mar 1–Dec 19, 2026",
+    metrics: [
+      { icon: TrendingUp, label: "Clicks", value: "4.42K" },
+      { icon: Users, label: "Impressions", value: "2.62M" },
+      { icon: Target, label: "Avg. CTR", value: "0.2%" },
+      { icon: BarChart3, label: "Avg. Position", value: "17.5" },
+    ],
+    highlights: [],
+  },
+  {
+    title: "Readymade Companies Worldwide",
+    url: "https://www.readymadecompaniesworldwide.com/",
+    description: "SEO project with search performance shown in Google Search Console.",
+    evidence: "Google Search Console · Mar 1–Dec 19, 2026",
+    metrics: [
+      { icon: TrendingUp, label: "Clicks", value: "3.72K" },
+      { icon: Users, label: "Impressions", value: "365K" },
+      { icon: Target, label: "Avg. CTR", value: "1%" },
+      { icon: BarChart3, label: "Avg. Position", value: "14.4" },
+    ],
+    highlights: [],
+  },
+  {
+    title: "UCI Ltd.",
+    url: "https://www.uci-ltd.com/",
+    description: "SEO project with search performance shown in Google Search Console.",
+    evidence: "Google Search Console · Mar 1–Dec 19, 2026",
+    metrics: [
+      { icon: TrendingUp, label: "Clicks", value: "1.23K" },
+      { icon: Users, label: "Impressions", value: "548K" },
+      { icon: Target, label: "Avg. CTR", value: "0.2%" },
+      { icon: BarChart3, label: "Avg. Position", value: "18.1" },
+    ],
+    highlights: [],
+  },
+  {
+    title: "Open a Dubai Company",
+    url: "https://www.openadubaicompany.com/",
+    description: "SEO project with search performance shown in Google Search Console.",
+    evidence: "Google Search Console · Mar 1–Dec 19, 2026",
+    metrics: [
+      { icon: TrendingUp, label: "Clicks", value: "211" },
+      { icon: Users, label: "Impressions", value: "170K" },
+      { icon: Target, label: "Avg. CTR", value: "0.1%" },
+      { icon: BarChart3, label: "Avg. Position", value: "38.9" },
+    ],
+    highlights: [],
+  },
 ];
 
 export const Projects = () => {
@@ -69,23 +145,37 @@ export const Projects = () => {
             Featured <span className="bg-gradient-primary bg-clip-text text-transparent">Projects</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Portfolio of high-performing AI-powered platforms with documented SEO success and revenue generation
+            A selection of websites with SEO results and client-ready performance evidence
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => (
             <Card 
-              key={index}
+              key={project.url}
               className="group overflow-hidden border-border/50 hover:border-primary/50 hover:shadow-card transition-all duration-500 bg-card/50 backdrop-blur-sm"
             >
-              <div className="relative overflow-hidden">
-                <img 
-                  src={project.image} 
-                  alt={project.title}
-                  className="w-full h-48 object-cover object-top transition-transform duration-500 group-hover:scale-110"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-background to-transparent opacity-60"></div>
+              <div className="relative h-48 overflow-hidden">
+                {project.image ? (
+                  <>
+                    <img 
+                      src={project.image} 
+                      alt={project.title}
+                      className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-background to-transparent opacity-60"></div>
+                  </>
+                ) : (
+                  <div className="h-full flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-primary/15 via-background to-accent/15">
+                    <div className="flex h-14 w-14 items-center justify-center rounded-full border border-primary/30 bg-primary/10">
+                      <Building2 className="h-7 w-7 text-primary" aria-hidden="true" />
+                    </div>
+                    <div className="text-center">
+                      <p className="text-xs font-semibold tracking-[0.2em] text-accent">SEO PROJECT</p>
+                      <p className="mt-1 text-sm text-muted-foreground">{new URL(project.url).hostname.replace(/^www\./, "")}</p>
+                    </div>
+                  </div>
+                )}
               </div>
               
               <CardContent className="p-6 space-y-4">
@@ -98,7 +188,7 @@ export const Projects = () => {
                   </p>
                 </div>
 
-                <div className="grid grid-cols-3 gap-4 py-4 border-y border-border/50">
+                <div className={`grid ${project.metrics.length > 3 ? "grid-cols-2" : "grid-cols-3"} gap-4 py-4 border-y border-border/50`}>
                   {project.metrics.map((metric, idx) => (
                     <div key={idx} className="text-center space-y-1">
                       <metric.icon className="h-5 w-5 mx-auto text-primary mb-1" />
@@ -108,14 +198,20 @@ export const Projects = () => {
                   ))}
                 </div>
 
-                <ul className="space-y-2">
-                  {project.highlights.map((highlight, idx) => (
-                    <li key={idx} className="text-sm text-muted-foreground flex items-start">
-                      <span className="text-accent mr-2">✓</span>
-                      {highlight}
-                    </li>
-                  ))}
-                </ul>
+                {project.evidence && (
+                  <p className="text-xs text-muted-foreground">{project.evidence}</p>
+                )}
+
+                {project.highlights.length > 0 && (
+                  <ul className="space-y-2">
+                    {project.highlights.map((highlight, idx) => (
+                      <li key={idx} className="text-sm text-muted-foreground flex items-start">
+                        <span className="text-accent mr-2">✓</span>
+                        {highlight}
+                      </li>
+                    ))}
+                  </ul>
+                )}
 
                 <Button 
                   variant="outline" 
