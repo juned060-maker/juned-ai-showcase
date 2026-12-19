@@ -21,6 +21,10 @@ import uciSearchConsole from "@/assets/metrics-uci-search-console.png";
 import uciAnalytics from "@/assets/metrics-uci-analytics.png";
 import dubaiCompanySearchConsole from "@/assets/metrics-openadubai-search-console.png";
 import dubaiCompanyAnalytics from "@/assets/metrics-openadubai-analytics.png";
+import sellPracticeSearchConsole from "@/assets/metrics-sellpractice-search-console.png";
+import sellPracticeAnalytics from "@/assets/metrics-sellpractice-analytics.png";
+import pearlAccountantsSearchConsole from "@/assets/metrics-pearlaccountants-search-console.png";
+import pearlAccountantsAnalytics from "@/assets/metrics-pearlaccountants-analytics.png";
 
 const metricsData = [
   {
@@ -34,6 +38,8 @@ const metricsData = [
       { src: readymadeCompaniesSearchConsole, alt: "Readymade Companies Worldwide Google Search Console report", label: "readymadecompaniesworldwide.com" },
       { src: uciSearchConsole, alt: "UCI Ltd. Google Search Console report", label: "uci-ltd.com" },
       { src: dubaiCompanySearchConsole, alt: "Open a Dubai Company Google Search Console report", label: "openadubaicompany.com" },
+      { src: sellPracticeSearchConsole, alt: "SellPractice Google Search Console report", label: "sellpractice.co.uk" },
+      { src: pearlAccountantsSearchConsole, alt: "Pearl Accountants Google Search Console report", label: "pearlaccountants.com" },
     ],
   },
   {
@@ -48,6 +54,8 @@ const metricsData = [
       { src: readymadeCompaniesAnalytics, alt: "Readymade Companies Worldwide Google Analytics report", label: "Readymade Companies Worldwide" },
       { src: uciAnalytics, alt: "UCI Ltd. Google Analytics report", label: "UCI Ltd." },
       { src: dubaiCompanyAnalytics, alt: "Open a Dubai Company Google Analytics report", label: "Open a Dubai Company" },
+      { src: sellPracticeAnalytics, alt: "SellPractice Google Analytics report", label: "SellPractice" },
+      { src: pearlAccountantsAnalytics, alt: "Pearl Accountants Google Analytics report", label: "Pearl Accountants" },
     ],
   },
   {
