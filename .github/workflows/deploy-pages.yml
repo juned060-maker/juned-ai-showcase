@@ -21,6 +21,24 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Fetch metric screenshots from Lovable
+        run: |
+          mkdir -p /tmp/metric-screenshots
+          for metadata in src/assets/*.png.asset.json; do
+            image=$(jq -r '.original_filename' "$metadata")
+            path=$(jq -r '.url' "$metadata")
+            curl --fail --silent --show-error --location \
+              "https://juned-ai-showcase.lovable.app${path}" \
+              --output "/tmp/metric-screenshots/${image}"
+            test -s "/tmp/metric-screenshots/${image}"
+          done
+
+      - name: Upload source screenshots
+        uses: actions/upload-artifact@v4
+        with:
+          name: lovable-metric-screenshots
+          path: /tmp/metric-screenshots/*.png
+
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
