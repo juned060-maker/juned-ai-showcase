@@ -11,6 +11,8 @@ import openEuropeanCompanyImg from "@/assets/project-openaeuropeancompany.png";
 import readymadeCompaniesImg from "@/assets/project-readymadecompanies.png";
 import uciLtdImg from "@/assets/project-uci-ltd.png";
 import openDubaiCompanyImg from "@/assets/project-openadubaicompany.png";
+import sellPracticeImg from "@/assets/metrics-sellpractice-search-console.png";
+import pearlAccountantsImg from "@/assets/metrics-pearlaccountants-search-console.png";
 
 type Project = {
   title: string;
@@ -110,6 +112,34 @@ const projects: Project[] = [
       { icon: Users, label: "Impressions", value: "365K" },
       { icon: Target, label: "Avg. CTR", value: "1%" },
       { icon: BarChart3, label: "Avg. Position", value: "14.4" },
+    ],
+    highlights: [],
+  },
+  {
+    title: "SellPractice.co.uk",
+    url: "https://sellpractice.co.uk/",
+    description: "UK specialist platform helping professional practice owners sell their businesses through valuation, buyer matching, and confidential sales support.",
+    image: sellPracticeImg,
+    evidence: "Google Search Console · Mar 1–Dec 19, 2026",
+    metrics: [
+      { icon: TrendingUp, label: "Clicks", value: "721" },
+      { icon: Users, label: "Impressions", value: "49.9K" },
+      { icon: Target, label: "Avg. CTR", value: "1.4%" },
+      { icon: BarChart3, label: "Avg. Position", value: "18.1" },
+    ],
+    highlights: [],
+  },
+  {
+    title: "Pearl Accountants",
+    url: "https://www.pearlaccountants.com/",
+    description: "Accounting and tax advisory website helping businesses and individuals with accounting, tax planning, bookkeeping, payroll, and financial compliance.",
+    image: pearlAccountantsImg,
+    evidence: "Google Search Console · Mar 1–Dec 19, 2026",
+    metrics: [
+      { icon: TrendingUp, label: "Clicks", value: "3.31K" },
+      { icon: Users, label: "Impressions", value: "1.18M" },
+      { icon: Target, label: "Avg. CTR", value: "0.3%" },
+      { icon: BarChart3, label: "Avg. Position", value: "23" },
     ],
     highlights: [],
   },
