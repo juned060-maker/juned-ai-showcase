@@ -50,8 +50,8 @@ const services = [
 
 export const Services = () => {
   return (
-    <section id="services" className="py-20 px-4 bg-gradient-dark">
-      <div className="container">
+    <section id="services" className="bg-gradient-dark px-4 py-24 md:py-28">
+      <div className="container mx-auto max-w-6xl">
         <div className="text-center mb-16 space-y-4">
           <Badge variant="outline" className="border-primary text-primary">
             DIGITAL MARKETING SERVICES

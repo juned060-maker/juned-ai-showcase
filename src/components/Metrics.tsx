@@ -109,8 +109,8 @@ const metricsData = [
 
 export const Metrics = () => {
   return (
-    <section id="metrics" className="py-20 px-4 bg-muted/30">
-      <div className="container">
+    <section id="metrics" className="bg-muted/30 px-4 py-24 md:py-28">
+      <div className="container mx-auto max-w-6xl">
         <div className="text-center mb-16 space-y-4">
           <Badge variant="outline" className="border-accent text-accent">
             DATA-DRIVEN RESULTS

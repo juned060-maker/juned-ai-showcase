@@ -31,7 +31,7 @@ const industries = [
 
 export const IndustryExpertise = () => {
   return (
-    <section className="py-20 px-4">
+    <section className="px-4 py-24 md:py-28">
       <div className="container max-w-6xl mx-auto">
         <div className="text-center mb-12 space-y-4">
           <Badge variant="outline" className="text-accent border-accent/50">

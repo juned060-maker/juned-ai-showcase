@@ -175,8 +175,8 @@ const projects: Project[] = [
 
 export const Projects = () => {
   return (
-    <section id="projects" className="py-20 px-4">
-      <div className="container">
+    <section id="projects" className="px-4 py-24 md:py-28">
+      <div className="container mx-auto max-w-6xl">
         <div className="text-center mb-16 space-y-4">
           <Badge variant="outline" className="border-accent text-accent">
             PROVEN RESULTS

@@ -5,18 +5,18 @@ import seoHero from "@/assets/seo-hero.jpg";
 
 export const Hero = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section id="about" className="relative flex min-h-[calc(100svh-4rem)] items-center justify-center overflow-hidden px-4 py-16 md:py-24">
       <div className="absolute inset-0 bg-gradient-dark opacity-90"></div>
       
-      <div className="container relative z-10 px-4 py-20">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+      <div className="container relative z-10 max-w-6xl">
+        <div className="grid items-center gap-12 lg:grid-cols-2 xl:gap-16">
           <div className="space-y-8 animate-slide-up">
             <Badge variant="outline" className="border-primary text-primary w-fit">
               DIGITAL MARKETING MANAGER
             </Badge>
             
             <div>
-              <h1 className="text-5xl md:text-7xl font-bold mb-4">
+              <h1 className="mb-4 text-5xl font-bold md:text-6xl">
                 Juned Ansari —{" "}
                 <span className="bg-gradient-primary bg-clip-text text-transparent">
                   Digital Marketing Manager

@@ -24,8 +24,8 @@ const metrics = [
     value: "324",
     title: "Google Ads Conversions",
     description: "Conversions shown across the three supplied Ads reports",
-    color: "text-green-500",
-    bgColor: "bg-green-500/10",
+    color: "text-accent",
+    bgColor: "bg-accent/10",
   },
   {
     icon: ShoppingBag,
@@ -40,17 +40,17 @@ const metrics = [
     value: "4,559",
     title: "Latest Analytics Key Events",
     description: "Merged across 7 supplied website Analytics reports",
-    color: "text-orange-500",
-    bgColor: "bg-orange-500/10",
+    color: "text-primary",
+    bgColor: "bg-primary/10",
   },
 ];
 
 export const ResultsPerformance = () => {
   return (
-    <section className="py-20 px-4 bg-muted/30">
+    <section className="bg-muted/30 px-4 py-24 md:py-28">
       <div className="container max-w-6xl mx-auto">
         <div className="text-center mb-12 space-y-4">
-          <Badge variant="outline" className="text-green-500 border-green-500/50">
+          <Badge variant="outline" className="text-primary border-primary/50">
             PROVEN RESULTS
           </Badge>
           <h2 className="text-4xl md:text-5xl font-bold">
