@@ -1,4 +1,4 @@
-import { MousePointerClick, Eye, Target, ShoppingBag } from "lucide-react";
+import { MousePointerClick, Eye, Target, ShoppingBag, Zap } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 
@@ -35,6 +35,14 @@ const metrics = [
     color: "text-primary",
     bgColor: "bg-primary/10",
   },
+  {
+    icon: Zap,
+    value: "4,559",
+    title: "Latest Analytics Key Events",
+    description: "Merged across 7 supplied website Analytics reports",
+    color: "text-orange-500",
+    bgColor: "bg-orange-500/10",
+  },
 ];
 
 export const ResultsPerformance = () => {
@@ -49,11 +57,11 @@ export const ResultsPerformance = () => {
             Selected Results & Performance
           </h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            Approximate organic totals combine reported Search Console results across sites. Generative AI visibility is excluded to avoid double-counting; Google Ads and Amazon results are shown separately.
+            Approximate organic totals combine reported Search Console results across sites. Latest Analytics key events merge 7 supplied website reports; Generative AI, Google Ads, and Amazon are shown separately.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
           {metrics.map((metric) => (
             <Card
               key={metric.title}
